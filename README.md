@@ -47,7 +47,6 @@ The admin can manage student records and marks, while students can log in to vie
 * Inheritance
 * Encapsulation
 * Polymorphism
-* Method Overriding
 * Functions
 * Loops
 * Conditional Statements
