@@ -2,21 +2,32 @@
 
 ## 📖 About
 
-Student Management System is a Python-based project that helps manage student records. It is built using **Python**, **Object-Oriented Programming (OOP)** concepts, and a **MySQL database** connected through **XAMPP**.
+The **Student Management System** is a Python-based application developed using **Object-Oriented Programming (OOP)** and **MySQL (XAMPP)**. It provides separate login panels for **Admin** and **Students**, allowing secure access based on user roles.
 
-This project allows users to add, view, search, update, and delete student information from the database.
+The admin can manage student records and marks, while students can log in to view their own report cards.
 
 ---
 
 ## ✨ Features
 
-* ➕ Add new students
-* 📋 View all student records
-* 🔍 Search students
-* ✏️ Update student details
-* 🗑️ Delete student records
-* 💾 Store data in MySQL database
-* 🧑‍💻 Built using Python OOP concepts
+### 👨‍💼 Admin Panel
+
+* Secure Admin Login
+* Add Student
+* Add Student Marks
+* View All Students
+* Search Student
+* Update Student Details
+* Update Student Marks
+* Delete Student
+* View Student Report Card
+* Logout
+
+### 👨‍🎓 Student Panel
+
+* Secure Student Login
+* View Personal Report Card
+* Logout
 
 ---
 
@@ -32,30 +43,27 @@ This project allows users to add, view, search, update, and delete student infor
 ## 📚 Python Concepts Used
 
 * Classes and Objects
-* Constructor (`__init__`)
+* Constructors (`__init__`)
 * Inheritance
 * Encapsulation
 * Polymorphism
 * Method Overriding
-* Class Methods
-* Static Methods
-* Property Methods
-* Exception Handling
 * Functions
 * Loops
 * Conditional Statements
+* Exception Handling
 * MySQL Database Connectivity
 
 ---
 
-## 📂 Project Structure
+## 🗂️ Project Structure
 
 ```text
 Student-Management-System/
 │── main.py
-│── database.py
+│── auth.py
 │── student.py
-│── person.py
+│── database.py
 │── config.py
 │── README.md
 ```
@@ -64,12 +72,12 @@ Student-Management-System/
 
 ## ▶️ How to Run
 
-1. Install Python.
-2. Install and start XAMPP.
-3. Start **Apache** and **MySQL** in XAMPP.
-4. Create the required MySQL database.
-5. Update your database connection details in the project.
-6. Run:
+1. Install Python on your computer.
+2. Install and open XAMPP.
+3. Start **Apache** and **MySQL**.
+4. Create the required MySQL database and tables.
+5. Update the database connection details in the project.
+6. Run the project:
 
 ```bash
 python main.py
@@ -77,16 +85,36 @@ python main.py
 
 ---
 
-## 🎯 Learning Outcome
+## 🔐 Login System
 
-By building this project, I learned:
+### Admin Login
 
-* Python programming
+The admin can log in to:
+
+* Manage student records
+* Manage student marks
+* View report cards
+* Perform all CRUD operations
+
+### Student Login
+
+Students can log in using their own credentials to:
+
+* View their personal report card
+
+---
+
+## 🎯 Learning Outcomes
+
+This project helped me learn:
+
 * Object-Oriented Programming (OOP)
-* CRUD operations
-* MySQL database connectivity
-* Exception handling
-* Writing clean and organized code
+* Role-Based Authentication
+* CRUD Operations
+* MySQL Database Integration
+* Exception Handling
+* Menu-Driven Applications
+* Clean and Modular Python Programming
 
 ---
 
